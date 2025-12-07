@@ -1,0 +1,197 @@
+/* ====== GENERAL PAGE ====== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f3;
+}
+
+/* ====== CONTAINER ====== */
+.container {
+    max-width: 420px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 25px 25px 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* ====== TABS ====== */
+.tabs {
+    display: flex;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    background: #f3f4f6;
+    padding: 3px;
+}
+
+.tab {
+    flex: 1;
+    padding: 8px 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.tab.active {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* ====== FORMS ====== */
+.form {
+    display: none;
+}
+
+.form.active {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.2);
+}
+
+/* ====== BUTTONS ====== */
+.btn {
+    width: 100%;
+    padding: 9px 0;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: transform 0.1s, box-shadow 0.1s, background 0.2s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+.btn-outline {
+    background: #ffffff;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    width: auto;
+    padding: 7px 14px;
+}
+
+.btn.small {
+    width: auto;
+    padding: 7px 12px;
+}
+
+/* ====== MESSAGES ====== */
+.message {
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.message.error {
+    color: #dc2626;
+}
+
+.message.success {
+    color: #16a34a;
+}
+
+/* ====== DASHBOARD ====== */
+.hidden {
+    display: none;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#user-balance {
+    font-weight: bold;
+}
+
+/* ====== CARDS & GRID ====== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.card {
+    background: #f9fafb;
+    border-radius: 10px;
+    padding: 10px 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.card h4 {
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+
+/* ====== FULL WIDTH CARD ====== */
+.full-width {
+    margin-top: 10px;
+}
+
+/* ====== TABLE ====== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+th, td {
+    padding: 6px 5px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+th {
+    font-weight: 600;
+    background: #f3f4f6;
+}

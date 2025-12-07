@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Banking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>💰 Simple Banking System</h2>
+
+    <!-- AUTH SECTION -->
+    <div id="auth-section">
+        <div class="tabs">
+            <button id="show-login" class="tab active">Login</button>
+            <button id="show-signup" class="tab">Signup</button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form id="login-form" class="form active">
+            <h3>Login</h3>
+            <div class="form-group">
+                <label for="login-username">Username</label>
+                <input type="text" id="login-username" required>
+            </div>
+            <div class="form-group">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" required>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <p id="login-message" class="message"></p>
+        </form>
+
+        <!-- SIGNUP FORM -->
+        <form id="signup-form" class="form">
+            <h3>Signup</h3>
+            <div class="form-group">
+                <label for="signup-username">Username</label>
+                <input type="text" id="signup-username" required>
+            </div>
+            <div class="form-group">
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" required>
+            </div>
+            <div class="form-group">
+                <label for="signup-deposit">Starting Deposit (min ₹500)</label>
+                <input type="number" id="signup-deposit" min="500" required>
+            </div>
+            <button type="submit" class="btn">Create Account</button>
+            <p id="signup-message" class="message"></p>
+        </form>
+    </div>
+
+    <!-- DASHBOARD SECTION -->
+    <div id="dashboard-section" class="hidden">
+        <div class="dashboard-header">
+            <div>
+                <h3>Welcome, <span id="user-name"></span> 👋</h3>
+                <p>Current balance: <span id="user-balance">₹0</span></p>
+            </div>
+            <button id="logout-btn" class="btn btn-outline">Logout</button>
+        </div>
+
+        <div class="grid">
+            <!-- Deposit -->
+            <div class="card">
+                <h4>Deposit Money</h4>
+                <form id="deposit-form">
+                    <div class="form-group">
+                        <label for="deposit-amount">Amount (₹)</label>
+                        <input type="number" id="deposit-amount" min="1" required>
+                    </div>
+                    <button type="submit" class="btn small">Deposit</button>
+                    <p id="deposit-message" class="message"></p>
+                </form>
+            </div>
+
+            <!-- Withdraw -->
+            <div class="card">
+                <h4>Withdraw Money</h4>
+                <form id="withdraw-form">
+                    <div class="form-group">
+                        <label for="withdraw-amount">Amount (₹)</label>
+                        <input type="number" id="withdraw-amount" min="1" required>
+                    </div>
+                    <button type="submit" class="btn small">Withdraw</button>
+                    <p id="withdraw-message" class="message"></p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Transactions -->
+        <div class="card full-width">
+            <h4>Transaction History</h4>
+            <table id="transactions-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Type</th>
+                        <th>Amount (₹)</th>
+                        <th>Balance After (₹)</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody id="transactions-body">
+                    <!-- JS will fill this -->
+                </tbody>
+            </table>
+            <p id="no-transactions" class="message">No transactions yet.</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
